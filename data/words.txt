@@ -1,0 +1,47 @@
+# Doodle Dash word list. One category per block, words separated by commas.
+# Lines starting with # are ignored. Edit freely.
+
+# animals
+dog, cat, cow, goat, horse, donkey, sheep, pig, rabbit, mouse, rat, squirrel, elephant, tiger, lion, leopard, cheetah, bear, panda, koala, kangaroo, monkey, gorilla, chimpanzee, giraffe, zebra, camel, deer, fox, wolf, jackal, hyena, rhinoceros, hippopotamus, crocodile, alligator, snake, cobra, lizard, chameleon, turtle, tortoise, frog, toad, fish, shark, whale, dolphin, octopus, squid, jellyfish, starfish, seahorse, crab, lobster, prawn, snail, slug, earthworm, spider, scorpion, ant, bee, wasp, butterfly, moth, caterpillar, dragonfly, mosquito, cockroach, grasshopper, ladybird, peacock, parrot, crow, pigeon, sparrow, eagle, vulture, owl, hen, rooster, duck, swan, goose, turkey, flamingo, penguin, ostrich, woodpecker, kingfisher, bat, hedgehog, porcupine, mongoose, otter, seal, walrus, sloth, buffalo, yak, reindeer, puppy, kitten
+
+# food and drink
+apple, banana, mango, grapes, orange, lemon, watermelon, pineapple, strawberry, cherry, papaya, guava, coconut, pomegranate, pear, peach, kiwi, litchi, avocado, carrot, onion, potato, tomato, brinjal, cabbage, cauliflower, broccoli, spinach, pumpkin, cucumber, radish, garlic, ginger, chilli, capsicum, peas, corn, mushroom, bread, butter, cheese, egg, omelette, rice, chapati, paratha, puri, dosa, idli, samosa, vada pav, pani puri, jalebi, laddoo, gulab jamun, barfi, kheer, biryani, curry, dal, pickle, papad, noodles, pasta, pizza, burger, sandwich, french fries, popcorn, chips, biscuit, chocolate, candy, lollipop, ice cream, cake, cupcake, donut, pancake, waffle, honey, jam, ketchup, salt, sugar, pepper, soup, salad, tea, coffee, milk, juice, lemonade, milkshake, lassi, soda, water bottle, tiffin box, chopsticks
+
+# household and objects
+chair, table, bed, sofa, cupboard, shelf, mirror, clock, alarm clock, calendar, lamp, bulb, tube light, candle, lantern, torch, fan, air conditioner, cooler, heater, fridge, stove, oven, microwave, mixer, toaster, kettle, pressure cooker, pan, pot, bucket, mug, cup, glass, plate, bowl, spoon, fork, knife, ladle, rolling pin, sieve, bottle, jar, basket, dustbin, broom, mop, soap, shampoo, toothbrush, toothpaste, comb, towel, pillow, blanket, mattress, curtain, carpet, doormat, window, door, lock, key, ladder, stairs, hammer, saw, axe, nail, screw, screwdriver, spanner, pliers, drill, rope, chain, magnet, scissors, needle, thread, button, zip, safety pin, umbrella, raincoat, suitcase, backpack, wallet, purse, coin, banknote, envelope, letter, stamp, parcel, newspaper, book, notebook, diary, pencil, pen, eraser, sharpener, ruler, crayon, paintbrush, glue, stapler, paper clip, chalk, blackboard, globe, map, telescope, microscope, binoculars, magnifying glass, camera, television, remote, radio, speaker, headphones, microphone, telephone, mobile phone, laptop, keyboard, computer mouse, printer, battery, charger, plug, switch, pendrive, robot, satellite, antenna
+
+# clothing and accessories
+shirt, t-shirt, trousers, jeans, shorts, skirt, dress, saree, kurta, turban, dupatta, jacket, sweater, scarf, muffler, gloves, socks, shoes, sandals, slippers, boots, cap, hat, helmet, belt, tie, bow tie, pocket, watch, ring, bangle, bracelet, necklace, earring, nose ring, anklet, crown, spectacles, sunglasses, mask, apron, uniform, pyjamas
+
+# body
+eye, ear, nose, mouth, lips, tongue, tooth, hair, beard, moustache, eyebrow, neck, shoulder, elbow, wrist, hand, finger, thumb, nail polish, knee, ankle, foot, heel, heart, brain, lungs, bone, skeleton, skull, muscle, stomach, footprint, fingerprint, shadow, dimple, wrinkle
+
+# nature and weather
+sun, moon, full moon, star, shooting star, comet, planet, earth, sky, cloud, rain, drizzle, thunder, lightning, storm, tornado, cyclone, flood, earthquake, volcano, rainbow, snow, snowflake, hail, fog, wind, mountain, hill, valley, cave, forest, jungle, desert, oasis, island, beach, sea, ocean, wave, river, waterfall, lake, pond, well, stream, glacier, iceberg, tree, palm tree, banyan tree, branch, leaf, root, trunk, flower, rose, lotus, sunflower, marigold, cactus, bamboo, grass, seed, sprout, nest, feather, rock, sand, pebble, fire, campfire, smoke, ash, bubble, sunrise, sunset, eclipse, galaxy, meteor
+
+# places and buildings
+house, hut, igloo, tent, palace, castle, fort, temple, mosque, church, gurudwara, school, college, library, hospital, clinic, bank, post office, police station, fire station, railway station, platform, bus stop, airport, harbour, lighthouse, bridge, tunnel, dam, road, crossroads, roundabout, footpath, park, playground, garden, farm, barn, zoo, museum, cinema, theatre, stadium, swimming pool, gym, market, mall, shop, bakery, restaurant, hotel, factory, chimney, windmill, skyscraper, apartment, balcony, roof, kitchen, bathroom, bedroom, garage, basement, fountain, statue, pyramid, space station, cemetery
+
+# transport
+bicycle, scooter, motorcycle, auto rickshaw, cycle rickshaw, car, taxi, jeep, van, bus, double decker, truck, tractor, bulldozer, crane, road roller, ambulance, fire engine, police van, train, engine, metro, tram, bullock cart, horse cart, boat, canoe, ship, ferry, submarine, raft, aeroplane, helicopter, rocket, spaceship, hot air balloon, parachute, glider, skateboard, roller skates, sledge, wheelchair, pram, wheel, steering wheel, tyre, traffic light, signboard, petrol pump, level crossing, ticket, seat belt, horn, headlight, anchor, sail, propeller
+
+# people and jobs
+baby, child, grandfather, grandmother, bride, groom, king, queen, prince, princess, soldier, police officer, firefighter, doctor, nurse, dentist, surgeon, teacher, student, principal, farmer, fisherman, gardener, carpenter, plumber, electrician, mechanic, painter, sculptor, tailor, barber, cobbler, potter, blacksmith, chef, waiter, shopkeeper, vegetable seller, milkman, postman, coolie, driver, conductor, ticket checker, pilot, sailor, astronaut, scientist, engineer, lawyer, judge, photographer, reporter, actor, singer, dancer, musician, magician, clown, juggler, acrobat, umpire, wrestler, boxer, thief, beggar, tourist, lifeguard
+
+# actions
+running, walking, jumping, dancing, singing, sleeping, snoring, yawning, sneezing, coughing, laughing, crying, smiling, shouting, whispering, clapping, waving, pointing, hugging, kneeling, sitting, climbing, crawling, swimming, diving, surfing, skiing, skating, cycling, driving, flying, falling, slipping, pushing, pulling, lifting, throwing, catching, kicking, punching, digging, sweeping, mopping, washing, bathing, brushing, shaving, cooking, frying, baking, eating, drinking, chewing, cutting, stirring, pouring, reading, writing, drawing, painting, knitting, sewing, fishing, hunting, planting, watering, milking, praying, meditating, exercising, stretching, juggling, hiding, searching, thinking, dreaming, blushing, winking, shivering, sweating, melting, bouncing, spinning, tickling
+
+# feelings and ideas
+happy, sad, angry, scared, surprised, confused, bored, tired, sleepy, hungry, thirsty, shy, proud, jealous, excited, nervous, love, dream, nightmare, gravity, electricity, birthday, wedding, holiday, homework, exam, traffic jam, queue
+
+# sports and games
+cricket, cricket bat, wicket, stumps, ball, football, goalpost, hockey, tennis, racket, badminton, shuttlecock, table tennis, volleyball, basketball, kabaddi, kho kho, wrestling, boxing, archery, bow and arrow, javelin, shot put, high jump, long jump, hurdles, marathon, weightlifting, swimming goggles, golf, bowling, billiards, carrom, chess, ludo, snakes and ladders, playing cards, dice, marbles, spinning top, kite flying, hide and seek, tug of war, see saw, swing, slide, merry go round, giant wheel, trophy, medal, whistle, scoreboard, referee
+
+# music and festivals
+guitar, violin, sitar, veena, flute, trumpet, drum, tabla, dholak, harmonium, piano, bell, cymbals, conch, orchestra, diya, rangoli, firecracker, sparkler, lantern festival, holi colours, water gun, garland, mehendi, sweets box, christmas tree, gift, balloon, party hat, confetti, fireworks, procession, idol, drum beat
+
+# fantasy and stories
+dragon, unicorn, mermaid, fairy, ghost, witch, wizard, magic wand, broomstick, giant, dwarf, vampire, zombie, mummy, monster, alien, flying saucer, superhero, villain, knight, sword, shield, armour, treasure, treasure map, pirate, pirate ship, genie, magic lamp, flying carpet, phoenix, ogre, goblin, crystal ball, potion, spell book, time machine, sea serpent, cyclops, centaur
+
+# everyday compounds
+rain boots, school bus, ice cube, snowman, sandcastle, scarecrow, birdcage, fishbowl, dog house, tree house, bunk bed, rocking chair, dining table, washing machine, sewing machine, vacuum cleaner, water tank, street light, manhole, speed breaker, flower pot, watering can, lunch box, pencil box, school bag, first aid kit, fire extinguisher, tooth fairy, shopping cart, price tag, photo frame, wind chime, dream catcher, hourglass, sundial, compass, periscope, stethoscope, thermometer, syringe, bandage, crutches, weighing scale, measuring tape, piggy bank, safe, mousetrap, fishing net, boomerang, slingshot

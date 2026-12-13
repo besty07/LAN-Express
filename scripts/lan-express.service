@@ -1,0 +1,14 @@
+[Unit]
+Description=LAN Express game server
+
+[Service]
+WorkingDirectory=%h/lan-express
+ExecStart=%h/node/bin/node server.js
+Environment=NODE_ENV=production
+Restart=on-failure
+RestartSec=2
+StandardOutput=append:%h/lan-express/server.log
+StandardError=append:%h/lan-express/server.log
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#1d3f73">
+  <title>LAN Express</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/games/games.css">
+</head>
+<body data-theme="hub">
+  <header id="top">
+    <span class="brand">LAN Express</span>
+    <button id="codeChip" class="chip" hidden></button>
+    <button id="menu" class="icon" aria-label="Players and settings" hidden>☰</button>
+    <button id="mute" class="icon" aria-label="Sound on or off">🔊</button>
+  </header>
+  <p id="offline" class="banner" role="status" hidden>Lost the connection. Reconnecting…</p>
+  <p id="toast" class="toast" role="status" hidden></p>
+
+  <main>
+    <section id="home">
+      <div class="ticket">
+        <div class="ticket-body">
+          <label for="name">Your name</label>
+          <input id="name" maxlength="16" autocomplete="off" placeholder="What should friends call you?">
+          <div id="avatars" class="avatars" role="group" aria-label="Pick a face"></div>
+        </div>
+        <form id="join" class="ticket-stub">
+          <label for="code">Have a room code?</label>
+          <div class="pair">
+            <input id="code" inputmode="numeric" pattern="[0-9]*" maxlength="6" autocomplete="off" placeholder="000000">
+            <button>Board</button>
+          </div>
+        </form>
+      </div>
+      <div id="openRooms" hidden>
+        <h2>Rooms on this network</h2>
+        <ul id="roomList" class="rooms"></ul>
+      </div>
+      <h2>Start a new room</h2>
+      <div id="posters" class="posters"></div>
+    </section>
+
+    <section id="lobby" hidden>
+      <div class="ticket">
+        <div class="ticket-body center">
+          <p class="muted">Room code</p>
+          <p id="roomCode" class="code"></p>
+          <button id="invite" class="accent wide">Add people</button>
+        </div>
+      </div>
+      <h2 id="seatTitle"></h2>
+      <div id="coach" class="coach"></div>
+      <h2>Game</h2>
+      <div id="picker" class="posters small"></div>
+      <div id="options" class="options"></div>
+      <div id="hostControls">
+        <label class="toggle"><input id="listed" type="checkbox"> Show this room on the home screen</label>
+        <label class="toggle"><input id="locked" type="checkbox"> Stop new people joining</label>
+        <button id="start" class="go wide">Start game</button>
+      </div>
+      <p id="lobbyHint" class="muted center"></p>
+      <h2>Chat while you wait</h2>
+      <ul id="lobbyLog" class="list lobby-log" aria-live="polite"></ul>
+      <form id="lobbyChat" class="pair">
+        <input id="lobbyText" maxlength="60" autocomplete="off" placeholder="Say something">
+        <button>Send</button>
+      </form>
+    </section>
+
+    <section id="stage" hidden></section>
+
+    <section id="over" hidden>
+      <h2 class="center">Final scores</h2>
+      <div id="podium" class="podium"></div>
+      <ol id="rest" class="list" start="4"></ol>
+      <div id="overControls">
+        <button id="again" class="go wide">Play again</button>
+        <button id="backToLobby" class="wide">Choose another game</button>
+      </div>
+      <p id="overHint" class="muted center">Waiting for the host.</p>
+    </section>
+  </main>
+
+  <div id="sheet" class="overlay" hidden>
+    <div class="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
+      <div class="sheet-head">
+        <h2 id="sheetTitle"></h2>
+        <button id="sheetClose" class="icon" aria-label="Close">✕</button>
+      </div>
+      <div id="sheetBody"></div>
+    </div>
+  </div>
+  <div id="confetti" aria-hidden="true"></div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/app.js"></script>
+  <script src="/games/doodle.js"></script>
+  <script src="/games/quiz.js"></script>
+  <script src="/games/tales.js"></script>
+  <script src="/games/spy.js"></script>
+</body>
+</html>
